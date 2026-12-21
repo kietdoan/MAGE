@@ -1,6 +1,6 @@
 # MAGE: Towards Generalizable Multi-timescale EEG Representations
 
-[Project website](https://kietdoan.github.io/MAGE-site/) (available after launch)
+[Project website](https://kietdoan.github.io/MAGE-site/)
 
 This repository provides the MAGE model, EEG preprocessing pipelines, pretraining code, downstream training, and multi-scale aggregator analysis.
 
