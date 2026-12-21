@@ -1,5 +1,7 @@
 # MAGE: Towards Generalizable Multi-timescale EEG Representations
 
+[Project website](https://kietdoan.github.io/MAGE-site/)
+
 This repository provides the MAGE model, EEG preprocessing pipelines, pretraining code, downstream training, and multi-scale aggregator analysis.
 
 ## Installation
@@ -155,4 +157,20 @@ python scripts/run_mage_aggregator_folders.py \
   ../MAGE_private_artifacts/results_seed100/multi_scale_faced \
   --output-dir ../MAGE_private_artifacts/aggregator_eval_multi_seed/faced_mage \
   --device 0
+```
+
+## Citation
+
+If you use MAGE in your research, please cite the [MAGE paper](https://arxiv.org/abs/2611.09928).
+
+```bibtex
+@misc{doan2026magegeneralizablemultitimescaleeeg,
+  title={MAGE: Towards Generalizable Multi-timescale EEG Representations},
+  author={Tuan-Kiet Doan and Van-Chien Nguyen and Trung-Hieu Tran and Quang-Hung Pham and Ngoc-Son Vu and Huy Phan and Phi Le Nguyen and Duc-Han Le and Nikola Simidjievski and Van-Tam Nguyen},
+  year={2026},
+  eprint={2611.09928},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2611.09928},
+}
 ```
